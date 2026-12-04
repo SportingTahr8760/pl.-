@@ -1,0 +1,13 @@
+iptv/
+├── README.md              — этот файл
+├── playlist.m3u           — собранный плейлист (148 каналов)
+├── build.py               — сборщик из двух источников iptv-org
+├── channels.py            — белый список с regex-патернами
+├── update.sh              — локальная пересборка + флешка
+├── setup-github.sh        — автодеплой на GitHub (одна команда)
+├── usb/
+│   ├── playlist.m3u       — копия для флешки
+│   └── INSTALL.txt        — TV-инструкция в plain text
+├── .github/workflows/
+│   └── build.yml          — ежедневное автообновление
+└── .gitignore
